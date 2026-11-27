@@ -3,7 +3,9 @@ A Python-based quantitative finance project analysing stock relationships, marke
 
 Projects:
 01.Learning & Implementation: Understanding and coding the concepts of correlation, covariance, beta, alpha and CAPM.
+
 02.Manual Analysis: Calculating financial metrics and visualising stock relationships using manually selected inputs.
+
 03.Automated Analysis: Comparing user-selected stocks using live historical data, automated calculations, statistical analysis and visualisations.
 
 Technologies:
